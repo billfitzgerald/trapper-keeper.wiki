@@ -1,3 +1,0 @@
-Install Instructions
-
-Creating CSVs
