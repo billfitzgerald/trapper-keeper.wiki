@@ -18,10 +18,10 @@ This process is straightforward. The best and most current instructions are avai
 
 Once Homebrew is installed, use it to install some additional dependencies:
 
-Ghostscript: `brew install ghostscript`
-ImageMagick: `brew install imagemagick`
-Geckodriver: `brew install geckodriver`
-OCRMyPDF: `brew install ocrmypdf`
+* Ghostscript: `brew install ghostscript`
+* ImageMagick: `brew install imagemagick`
+* Geckodriver: `brew install geckodriver`
+* OCRMyPDF: `brew install ocrmypdf`
  
 At present, OCRMyPDF is not required on for Trapper Keeper on OSX, but it will be incorporated in the near future. See this issue for details: https://github.com/billfitzgerald/trapper-keeper/issues/19
 
@@ -33,8 +33,8 @@ OSX ships with an outdated version of Python. Use Homebrew to get the latest ver
 
 Check your version:
 
-`python --version`
-`python3 --version`
+* `python --version`
+* `python3 --version`
 
 When you run `python3 --version` you should see a version of 3.9.10 or greater.
 
@@ -46,20 +46,20 @@ Use pip to install `virtualenv`. Pip is installed alongside python, and `virtual
 
 In this documentation, you will create a project in your `Documents` directory.
 
-`cd ~/Documents`
-`mkdir python-projects`
-`cd python-projects`
-`mkdir trap_keep`
-`cd trap_keep`
+* `cd ~/Documents`
+* `mkdir python-projects`
+* `cd python-projects`
+* `mkdir trap_keep`
+* `cd trap_keep`
 
 ## 6. Finish Up!
 
 Now that you have created a directory at `~/Documents/python-projects/trap_keep` you can create the virtual environment for the project.
 
-`virtualenv venv`
-`source venv/bin/activate`
-`git clone https://github.com/billfitzgerald/trapper-keeper.git`
-`cd trapper-keeper/`
-`pip install -r requirements.txt`
+* `virtualenv venv`
+* `source venv/bin/activate`
+* `git clone https://github.com/billfitzgerald/trapper-keeper.git`
+* `cd trapper-keeper/`
+* `pip install -r requirements.txt`
 
 You are now ready to archive some urls!
