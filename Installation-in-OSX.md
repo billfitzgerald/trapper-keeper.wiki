@@ -1,4 +1,4 @@
-These instructions assume you have a running Mac computer running a recent version of OSX. 
+These instructions assume you have a running Mac computer running a recent version of OSX. These install instructions are all entered via the command line.
 
 ## 0. Optional: Switch to bash
 
