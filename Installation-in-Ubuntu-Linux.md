@@ -2,8 +2,8 @@ Trapper Keeper was developed on Ubuntu 20.04, and these instructions are specifi
 
 ## 0. Get everything up to date
 
-`sudo apt update`
-`sudo apt -y upgrade`
+* `sudo apt update`
+* `sudo apt -y upgrade`
 
 ## 1. Check Python Version
 
