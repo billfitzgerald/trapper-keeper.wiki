@@ -8,7 +8,33 @@ I prefer bash to zsh. This is arbitrary, so feel free to skip this step.
 
 ## 1. Install Xcode, which provides basic tools for making fun things in OSX.
 
+### 1a. This works in nearly all cases
+
 `xcode-select --install`
+
+### 1b. If 1a doesn't work
+
+If the standard command does not install Xcode then the install might need to be installed via the software update process.
+
+In the terminal window, enter:
+
+`softwareupdate --list`
+
+If there is an update related to Xcode, you will see it listed.
+
+If you have more than one version, I generally recommend going with the latest version:
+
+`softwareupdate --install "Command Line Tools for Xcode-XX.Y"`
+
+Replace **XX.Y** with the correct version number
+
+### 1c. Verify the install
+
+To verify the install, enter these two commands:
+
+`xcode-select -p` - this should show the version of Xcode you have installed.
+
+`gcc --version` - this should give you information about **gcc**
 
 ## 2. Install Homebrew, a package manager for OSX.
 
